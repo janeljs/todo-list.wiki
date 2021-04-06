@@ -1,0 +1,18 @@
+# TO-DO LIST 서비스
+
+## 기능 목록
+
+### 카드 등록
+- card
+  - title, contents, author, createdDate
+- number of tasks
+
+### 칼럼 별 최신순으로 정렬
+
+### 카드 삭제
+
+### 카드 수정
+
+### 카드 이동
+
+### 메뉴
