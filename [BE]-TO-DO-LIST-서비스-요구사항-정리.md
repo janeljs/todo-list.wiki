@@ -4,7 +4,7 @@
 
 ### 카드 등록
 - card
-  - title, contents, author, createdDate
+  - title, contents, author, status, createdDate
 - number of tasks
 
 ### 칼럼 별 최신순으로 정렬
