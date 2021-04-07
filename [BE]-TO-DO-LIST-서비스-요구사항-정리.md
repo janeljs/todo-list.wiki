@@ -10,8 +10,9 @@
 
 ### 카드 등록
 - card
-  - title, contents, author, status, createdDate
+  - title, contents, author(User 객체), status(to-do, doing done), postTime
 - number of tasks
+
 
 ### 칼럼 별 최신순으로 정렬
 
