@@ -1,9 +1,9 @@
-### 사용자
+### User
 - name
 - url (사진)
 - cards (리스트)
 
-### 카드
+### Card
 - author
 - title
 - contents
