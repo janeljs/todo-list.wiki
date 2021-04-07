@@ -1,6 +1,12 @@
 # TO-DO LIST 서비스
 
 ## 기능 목록
+### 사용자 등록
+- User
+  - name
+  - password
+  - url (사진)
+  - cards (리스트)
 
 ### 카드 등록
 - card
