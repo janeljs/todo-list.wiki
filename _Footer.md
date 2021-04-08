@@ -1,2 +1,0 @@
-iOS_develop
-BE_develop
