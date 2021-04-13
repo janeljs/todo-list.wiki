@@ -58,7 +58,7 @@
                            "name": "lia",
                            "profileUrl":"https:image-string-dfsd.jpg"
                   },
-                  "postTime" : "2021-04-09 02:17:38" 
+                  "postTime" : "2021-04-09 02:17" 
               }
     ]}, 
     {"done": [card]}
@@ -76,7 +76,7 @@
                                 "name": "min",
                                 "profileUrl":"https:image-string-dfsd.jpg"
                              },
-                     "postTime" : "2021-04-09 02:17:38" 
+                     "postTime" : "2021-04-09 02:17" 
                    },
           "status" : "update"
 }]  
